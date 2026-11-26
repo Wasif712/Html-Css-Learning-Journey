@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Images</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .image-container {
+            width: 90%;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Image Example</h1>
+
+    <div class="image-container">
+        <img src="design.jpg" alt="Beautiful landscape">
+    </div>
+    <img src="scale.jpg" srcset="scale.jpg 500w,
+             size.jpg 1000w,
+             device-media.jpg 1500w" sizes="(min-width: 1024px) 33vw, 100vw" alt="Responsive Hero Image">
+
+</body>
+
+</html>

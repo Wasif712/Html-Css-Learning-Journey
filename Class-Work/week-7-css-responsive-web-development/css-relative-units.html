@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Relative Units</title>
+
+    <style>
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            width: 100%;
+            min-height: 100vh;
+            padding: 2rem;
+            box-sizing: border-box;
+            background: #e8eef7;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(24px, 5vw, 48px);
+        }
+
+        p {
+            font-size: 1rem;
+        }
+
+        .box {
+            width: 80%;
+            margin: 2rem auto;
+            padding: 1.5rem;
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero">
+        <h1>Responsive Web Design</h1>
+
+        <p>
+            Learning CSS Relative Units.
+        </p>
+
+        <div class="box">
+            This box uses percentage width and rem spacing.
+        </div>
+    </section>
+</body>
+</html>
